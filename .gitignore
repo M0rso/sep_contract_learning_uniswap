@@ -1,0 +1,35 @@
+# secrets
+.env
+*.env
+.env.*
+*.key
+*.pem
+secrets*
+private*
+mnemonic*
+
+# node
+node_modules/
+npm-debug.log*
+yarn.lock
+package-lock.json
+
+# hardhat
+artifacts/
+cache/
+coverage/
+typechain/
+typechain-types/
+*.dbg.json
+*.dbg.json.gz
+
+# outputs
+stage*_out_*/
+*.json
+*.jsonl
+*.csv
+
+# editor
+.vscode/
+.idea/
+.DS_Store
